@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    
+    <!-- Página de inicio -->
+    <welcome-file-list>
+        <welcome-file>Login.jsp</welcome-file>
+    </welcome-file-list>
+    
+    <!-- Mapeo de servlets -->
+    <servlet>
+        <servlet-name>srvLogin</servlet-name>
+        <servlet-class>Controlador.SrvLogin</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>srvLogin</servlet-name>
+        <url-pattern>/srvLogin</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>SrvEvento</servlet-name>
+        <servlet-class>Controlador.SrvEvento</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>SrvEvento</servlet-name>
+        <url-pattern>/SrvEvento</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>srvAsistencia</servlet-name>
+        <servlet-class>Controlador.srvAsistencia</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>srvAsistencia</servlet-name>
+        <url-pattern>/srvAsistencia</url-pattern>
+    </servlet-mapping>
+    
+</web-app>
